@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FRECA BEAUTY Salon | Beauty in Kampala</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --primary: #d97706;   /* Warm gold */
+      --dark: #1f2937;
+      --light: #f8fafc;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      
+    }
+
+    /* Header */
+    header {
+      background: var(--dark);
+      color: white;
+      padding: 15px 20px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--primary);
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background-image : url("h2.jpg");
+      background-size : cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      margin-top: 60px;
+    }
+
+    .hero-content {
+      max-width: 700px;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .cta-button {
+      background-color: var(--primary);
+      color: white;
+      padding: 15px 32px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .cta-button:hover {
+      background-color: #b45309;
+      transform: scale(1.05);
+    }
+
+    /* Services */
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      background-image: url("h1.jpg");
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: var(--dark);
+      font-size: 2rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .service-card {
+      background: linear-gradient(to left,pink 50%,red);
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    /* Floating WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      z-index: 2000;
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="logo">Golden Touch</div>
+      <div>📍 Kampala • Beauty Salon</div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Look Beautiful.<br>Feel Confident.</h1>
+      <p>Professional hair, nails & beauty services in Kampala</p>
+      <button class="cta-button" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+        Book Appointment
+      </button>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>💇‍♀️ Hair Styling</h3>
+        <p>Weaves, braids, relaxers, cuts & coloring</p>
+      </div>
+      <div class="service-card">
+        <h3>💅 Nails</h3>
+        <p>Manicure, Pedicure, Gel & Acrylic</p>
+      </div>
+      <div class="service-card">
+        <h3>🧖‍♀️ Facial & Makeup</h3>
+        <p>Facials, waxing & professional makeup</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Visit or Contact Us</h2>
+    <p style="text-align: center; font-size: 1.2rem; margin-bottom: 30px;">
+      📍 Near Kisementi, Kampala<br>
+      <strong style="font-size: 1.4rem; color: var(--primary);">0758 991 506</strong>
+    </p>
+    
+    <div style="text-align: center;">
+      <a href="https://wa.me/256758991506?text=Hello%20FRECA%20BEAUTY%20Salon%2C%20I%20want%20to%20book%20an%20appointment" 
+         target="_blank" 
+         class="cta-button">
+        Book via WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/256758991506?text=Hello%20Golden%20Touch%20Salon" 
+     class="whatsapp-float" 
+     target="_blank">
+    💬
+  </a>
+
+  <footer>
+    <p>&copy; 2026 FRECA BEAUTY Salon • Kampala</p>
+    <p>Making you shine every day</p>
+  </footer>
+
+  <script>
+    console.log("%c✅ Basic Salon Landing Page Loaded", "color: #d97706; font-weight: bold");
+  </script>
+</body>
+</html>
